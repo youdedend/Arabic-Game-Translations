@@ -14,3 +14,7 @@
 
 ## Rhythm Heaven Groove — جنة الألحان: التناغم (Nintendo Switch / Eden Emulator)
 - **التعريب الكامل (الشعار العربي + شارات التقييم العشر + إعادة كتابة كاملة بروح مرحة + إصلاح خط التصنيف):** [تحميل Rhythm_Heaven_Groove_Arabic_Final.zip](https://github.com/youdedend/Arabic-Game-Translations/raw/main/Rhythm-Heaven-Groove/Rhythm_Heaven_Groove_Arabic_Final.zip)
+
+## Silver Pines — سيلفر باينز (Nintendo Switch / Eden / Yuzu / Ryujinx)
+- **التعريب الكامل النهائي (الحوارات والقوائم والملاحظات والألعاب المصغّرة + الشعار العربي «سيلفر باينز» الثابت والمتحرك في شاشة البداية والقائمة الرئيسية):** [تحميل Silver_Pines_Arabic_Final.zip](https://github.com/youdedend/Arabic-Game-Translations/raw/main/Silver-Pines/Silver_Pines_Arabic_Final.zip)
+
